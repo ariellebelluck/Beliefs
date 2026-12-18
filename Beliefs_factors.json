@@ -47,11 +47,11 @@
     "formSchema": {
         "schema": {
             "type": "object",
-            "title": "When a child is working on an activity, a parent/guardian will sometimes step in and complete the task for the child.",
+            "title": "Parent Survey",
             "properties": {
                 "why-TO": {
                     "type": "string",
-                    "title": "<span style=\"font-weight: normal;\">Think about the times you take over and complete a task for your child. Why do you decide to step in? Feel free to list several reasons.</span>",
+                    "title": "<span style=\"font-weight: normal;\">When a child is working on an activity, a parent/guardian will sometimes step in and complete the task for the child. Think about the times you take over and complete a task for your child. Why do you decide to step in? Feel free to list several reasons.</span>",
                     "required": true,
                     "minLength": 20
                 },
@@ -2244,7 +2244,7 @@
       "kind": "exp-lookit-images-audio",
       "baseDir": "https://raw.githubusercontent.com/ariellebelluck/lookit-stimuli-template-beliefs/master/",
       "audioTypes": ["mp3", "ogg"],
-      "audio": "progress-3-factors",
+      "audio": "progress-3",
       "images": [
         { "id": "progress-3", "src": "progress-3-factors-four.png", "position": "fill" }
       ],
